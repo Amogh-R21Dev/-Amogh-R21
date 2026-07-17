@@ -14,6 +14,13 @@ I'm interested in full stack development, AI, and creating applications that sol
 
 ---
 
+## 💭 Quote of the Moment
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark" alt="Quote"/>
+</p>
+
+--
 ## 🛠 Tech Stack
 
 <p align="left">
