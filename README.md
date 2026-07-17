@@ -40,14 +40,7 @@ A computer vision application built using MediaPipe and OpenCV that detects eye 
 ### 📚 Study Buddy
 A student-focused web application designed to make studying more organized through useful academic tools and resources.
 
----
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Amogh-R21Dev&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amogh-R21Dev&layout=compact&theme=github_dark&hide_border=true" />
-</p>
 
 ---
 
