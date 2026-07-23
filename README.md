@@ -34,8 +34,8 @@ I'm interested in full stack development, AI, and creating applications that sol
 ### 📈 Burr Prediction
 A machine learning project that predicts burr formation using manufacturing data to support quality analysis and improve manufacturing processes.
 
-### 👁️ Eye Exercise Detection
-A computer vision application built using MediaPipe and OpenCV that detects eye exercises and helps users perform guided eye workouts.
+### 👁️ Drive Alert
+Computer vision system using MediaPipe & OpenCV to detect driver fatigue in real time through eye and mouth tracking.
 
 ### 📚 Study Buddy
 A student-focused web application designed to make studying more organized through useful academic tools and resources.
